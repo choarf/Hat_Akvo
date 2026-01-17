@@ -1,1 +1,1 @@
-# AKVO_KICAD_Components
+# Hat_Akvo
